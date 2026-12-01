@@ -4,9 +4,9 @@ go 1.27.4
 
 require (
 	github.com/BurntSushi/toml v1.6.0
-	github.com/gopacket/gopacket v1.7.7
+	github.com/gopacket/gopacket v1.8.1
 	github.com/refraction-networking/utls v1.8.2
-	golang.org/x/net v0.62.0
+	golang.org/x/net v0.63.0
 )
 
 require (
