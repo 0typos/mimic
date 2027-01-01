@@ -9,10 +9,10 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@caido/sdk-backend": "0.59.1",
-    "@types/node": "26.6.6",
+    "@caido/sdk-backend": "0.60.0",
+    "@types/node": "26.6.12",
     "mimic-caido-shared": "workspace:*",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3"
   }
 }
